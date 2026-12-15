@@ -1,19 +1,19 @@
 ---
 name: vtc-spaces
 description: >-
-  Use the VTC Spaces MCP server to search public Spaces and people, or, after OAuth sign-in,
+  Use the VTC Spaces MCP server, after sign-in, to search public Spaces and people,
   inspect a Space's data, list its apps, run confirmed AI Guide actions and draft workflows.
 ---
 
 # VTC Spaces MCP
 
-Each session is scoped to one VTC Space you belong to (or, without sign-in, to public data only).
+Sign-in is required. Each session is scoped to one VTC Space you belong to.
 
 ## Connect
 
 - Add `https://mcp.vtc.com/mcp` as a remote (Streamable HTTP) MCP server and click **Connect**.
   The browser opens VTC sign-in (email code) and a Space picker; tokens refresh automatically.
-- Without signing in, the public/guest tools still work.
+- Sign-in is required for every request; there is no guest access.
 - Headless/CI: use a Space token from the app's Developer Help as `Authorization: Bearer <token>`.
 
 ## After connecting
@@ -33,7 +33,7 @@ Each session is scoped to one VTC Space you belong to (or, without sign-in, to p
 
 | Goal | Tools |
 |------|-------|
-| Public discovery | `search_public`, `set_guest_context`, `list_guest_public_apps` |
+| Public discovery (after sign-in) | `search_public`, `set_guest_context`, `list_guest_public_apps` |
 | Space data | `list_collections` → `sample_document` / `find_documents` |
 | Apps / API shapes | `list_space_apps`, `get_ai_manifest`, `list_developer_catalog` |
 | Guide action | `list_available_actions` → `execute_action` (confirmed) |

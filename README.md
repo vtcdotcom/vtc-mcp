@@ -2,14 +2,14 @@
 
 Connect Cursor, Claude, ChatGPT, VS Code or any MCP client to [VTC](https://vtc.com) Spaces.
 
-- **Without signing in:** search public Spaces, networks and people, browse a Space's public apps and public collections.
-- **After OAuth sign-in:** work inside a Space you belong to: inspect its data (read-only), list installed apps and their AI manifests, run AI Guide actions after an explicit confirmation step, and draft, save or dry-run Space workflows.
+- **Sign-in is required** for every request: OAuth sign-in, or a VTC developer token in the `Authorization` header.
+- **Once signed in:** search public Spaces, networks and people, browse a Space's public apps and public collections, and work inside a Space you belong to: inspect its data (read-only), list installed apps and their AI manifests, run AI Guide actions after an explicit confirmation step, and draft, save or dry-run Space workflows.
 
 | | |
 |---|---|
 | Endpoint | `https://mcp.vtc.com/mcp` |
 | Transport | Streamable HTTP |
-| Auth | OAuth 2.1 (PKCE, dynamic client registration) via `https://api.vtc.com`; guest mode for public tools |
+| Auth | OAuth 2.1 (PKCE, dynamic client registration) via `https://api.vtc.com`, or a VTC developer token as `Authorization: Bearer <token>`; sign-in is required |
 | Registry | [`com.vtc/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.vtc/mcp) in the official MCP Registry |
 | Docs | https://vtc.com/developers |
 
@@ -58,7 +58,7 @@ Each connection is scoped to **one Space**. Tools can't read other Spaces.
 
 R = read-only · W = changes state · D = destructive/consequential; always requires a confirmation token first
 
-### Public (no sign-in)
+### Public data (after sign-in)
 
 | Tool | Type | What it does |
 |---|---|---|
