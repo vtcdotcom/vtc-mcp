@@ -5,7 +5,11 @@ alwaysApply: false
 
 # VTC Spaces MCP
 
-## Guest (no sign-in)
+## Sign-in required
+
+- Every request needs OAuth sign-in or a VTC developer token in the `Authorization` header
+
+## Public data (after sign-in)
 
 - `search_public` / `search_public_spaces` / `search_public_people` find public Spaces, networks and people
 - `set_guest_context` binds one public Space for this session, then `list_guest_public_apps`,

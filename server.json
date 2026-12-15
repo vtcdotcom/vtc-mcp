@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vtc/mcp",
+  "description": "Sign-in required. Search public VTC Spaces and people, query Space data, run AI actions, workflows.",
+  "title": "VTC Spaces",
+  "version": "0.5.2",
+  "websiteUrl": "https://vtc.com/developers",
+  "icons": [
+    {
+      "src": "https://vtc.com/favicon.ico",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.vtc.com/mcp",
+      "headers": [
+        {
+          "description": "Required for headless/CI: 'Bearer <Space JWT>' from Developer Help. Interactive clients use MCP OAuth (api.vtc.com) instead. Sign-in is required.",
+          "isSecret": true,
+          "name": "Authorization",
+          "isRequired": true
+        }
+      ]
+    }
+  ]
+}
