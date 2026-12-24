@@ -3,7 +3,11 @@
   "name": "com.vtc/mcp",
   "description": "Sign-in required. Search public VTC Spaces and people, query Space data, run AI actions, workflows.",
   "title": "VTC Spaces",
-  "version": "0.5.2",
+  "version": "0.5.3",
+  "repository": {
+    "url": "https://github.com/vtcdotcom/vtc-mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://vtc.com/developers",
   "icons": [
     {

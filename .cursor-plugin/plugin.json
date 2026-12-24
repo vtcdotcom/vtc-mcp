@@ -1,7 +1,7 @@
 {
   "name": "vtc-spaces",
   "displayName": "VTC Spaces",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Connect Cursor to VTC Spaces (sign-in required): search public Spaces and people, inspect Space data, list and run a Space's apps' AI Guide actions (with confirmation) and draft workflows.",
   "author": {
     "name": "VTC",
